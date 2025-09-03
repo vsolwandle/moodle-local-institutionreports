@@ -1,0 +1,26 @@
+/* Institution Reports plugin styles */
+
+.ir-controls .ir-field {
+    min-width: 220px;
+}
+.ir-controls .form-label {
+    margin-bottom: 0.25rem;
+}
+.ir-controls {
+    border: 1px solid #e9ecef;
+}
+
+/* Progress element polish (also used on user.php page) */
+progress {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 14px;
+    border-radius: 7px;
+    background-color: #e9ecef;
+}
+progress::-webkit-progress-value {
+    border-radius: 7px;
+}
+progress::-moz-progress-bar {
+    border-radius: 7px;
+}
